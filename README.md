@@ -1,5 +1,5 @@
 # 👋 Olá! Eu sou a Sofhia Kobor Dias
-### 🎓 Técnica em Desenvolvimento de Sistemas | Graduanda em IA | Assistente de Dados
+### 🎓 Técnica em Desenvolvimento de Sistemas | Graduanda em IA | Analista de Dados
 
 <div align="center">
   
